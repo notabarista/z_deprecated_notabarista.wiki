@@ -5,16 +5,13 @@ Anyone who wants to contribute to the **I AM NOT A BARISTA** project can check o
 
 In order to organize our work we use GitHub issues.  A issue usually represents a task that can be done by a single contributor.
 
-In next chapter the  issues and the workflow are described.
+Bellow we will try to offer a better description of how to work with issues.
 
 ## Working with issues
 
 ### Issue Types
-* Bug 
-* Task
-* Testing
-* Documentation
-
+* Bug: a feature thatdoes not work as intended and needs to be fixed
+* Task: a work package (feature, document, etc) 
 
 ### Issue status
 * Open: newly created issue, must be vetted (if accepted will be moved into Open)
@@ -30,13 +27,15 @@ We  have defined a linear workflow that is described in the following picture
 
 ![workflow](images/workflow.PNG)
 
-Steps:
+#### Steps:
 1. The contributor chooses an issue from the **To do** column and assigns it to himself. 
 2. Before starting working on it moves the issue to **In Progress** column.
 3. When the task is finished the ticket is moved to  **Review in progress** column,a review is created, and findings solved.
  4. After all findings are fixed and the review is approved the ticket will be moved to **Review approved** column.
 5. An administrator will Move the ticket to **Done**.
 
+### Creating a new issue:
+How to create a new issue is presented here.
 
 
 

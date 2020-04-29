@@ -9,6 +9,13 @@ In next chapter the  issues and the workflow are described.
 
 ## Working with issues
 
+### Issue Types
+* Bug 
+* Task
+* Testing
+* Documentation
+
+
 ### Issue status
 * Open: newly created issue, must be vetted (if accepted will be moved into Open)
 * To do:  planned issue but not started

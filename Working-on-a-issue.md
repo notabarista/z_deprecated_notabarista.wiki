@@ -32,3 +32,9 @@ Steps:
 2. Before starting working on it moves the issue to ** In Progress**
 3. When the task is finished the ticket is moved to  **Review in progress**,a review is created, and findings solved. 4. After all findings are fixed and the review is approved the ticket will be moved to **Review approved** column.
 5. An administrator will Move the ticket to **Done**.
+
+
+
+
+
+

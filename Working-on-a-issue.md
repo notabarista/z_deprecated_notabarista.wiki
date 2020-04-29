@@ -1,14 +1,7 @@
 # Working on a issue
 
 ## Introduction
-
-A contributor that is working on a specific task can create an issue on GitHub Project.
-
-The issue will contain details related to the specific work. 
-Once is created anyone who wants to work on the task can assign the issue to them.
-
-Note: For more information about how an issue is created click <here> 
-
+For any task that is required to work on, anyone who wants to contribute to the application can add new issues.
 All issues can be found in the Project [section](https://github.com/IAMNOTABARISTA/notabarista/projects/2)
 
 ## Working with issues

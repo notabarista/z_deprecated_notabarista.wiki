@@ -15,7 +15,9 @@ Two types of issues are defined:
 
 3. Click on the three dots of the note and select _Convert to issue_.
 
-4. Add description in the body. 
+4. Add description in the body - follow the guide lines
+
+5. Check if guidelines are respected.
 
 ### Guidelines for tasks
 

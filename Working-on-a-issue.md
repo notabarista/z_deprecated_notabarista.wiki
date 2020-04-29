@@ -5,7 +5,7 @@
 A contributor that is working on a specific task can create an issue on GitHub Project.
 
 The issue will contain details related to the specific work. 
-Once is created anyone who wants to work on the task can assign the issue to them.
+Once the issue is created anyone who wants to work on the task can assign the to them.
 
 Note: For more information about how an issue is created click <here> 
 

@@ -1,7 +1,7 @@
 # Working on a issue
 
 ## Introduction
-For any task that is required to work on, anyone who wants to contribute to the application can add new issues.
+Aanyone who wants to notabarista can support our app development
 All issues can be found in the Project [section](https://github.com/IAMNOTABARISTA/notabarista/projects/2)
 
 ## Working with issues

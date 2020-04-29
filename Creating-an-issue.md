@@ -1,3 +1,5 @@
+# Creating an issue
+
 ## Introduction
 
 This document contains the general guidelines on how to create an issue.
@@ -6,6 +8,16 @@ Two types of issues are defined:
 * Task
 * Bug.
 
+### Steps to create a new issue
+1. Click on the plus sign in the _Open_ board.
+
+2. Write a title for the note and click _Add_.
+
+3. Click on the three dots of the note and select _Convert to issue_.
+
+4. Add description in the body - follow the guide lines.
+
+5. Check if guidelines are respected.
 
 ### Guidelines for tasks
 
@@ -24,7 +36,7 @@ Description:
 * Attach useful resources(images, links, etc)
 * (OPTIONAL) Set the ticket priority using one of the labels: _minor_, _major_, _critical_
 
-Verification criteria: if needed to add additional information that can help to check the task functionality
+Verification criteria: if needed to add additional information that can help to check the task functionality.
  
 
 #### Definition of Done
@@ -32,11 +44,10 @@ Verification criteria: if needed to add additional information that can help to 
 To consider that an issue is done, _all_ acceptance criteria requires to be covered.
 
 Bellow we have the acceptance criteria's that can be present in the issue description:
-* All new code modified must be tested before review
+* All issues **must** be reviewed
 * Code guidelines should be consistent - TBD
 * Unit/Developer tests for core functionality
-* Static analysis code required
+* (OPTIONAL) Static analysis code required
 
 ### Bug
-
-### Verification criteria
+TBD

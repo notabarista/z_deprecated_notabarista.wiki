@@ -7,7 +7,7 @@ A contributor that is working on a specific task can create an issue on GitHub P
 The issue will contain details related to the specific work. 
 Once the issue is created anyone who wants to work on the task can assign the to them.
 
-Note: For more information about how an issue is created click <here> 
+**Note**: For more information about how an issue is created click here. 
 
 All issues can be found in the Project [section](https://github.com/IAMNOTABARISTA/notabarista/projects/2)
 

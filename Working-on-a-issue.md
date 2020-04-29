@@ -11,7 +11,7 @@ Note: For more information about how an issue is created click <here>
 
 All issues can be found in the Project [section](https://github.com/IAMNOTABARISTA/notabarista/projects/2)
 
-## Workflow
+## Working with issues
 
 ### Issue status
 * Open: newly created issue, must be vetted (if accepted will be moved into Open)
@@ -21,6 +21,9 @@ All issues can be found in the Project [section](https://github.com/IAMNOTABARIS
 * Review approved: the issue was successfully verified  and meets the verification criteria
 * Done: Issue is complete , no more work has to be done
 
+### Workflow
+
+We  have defined a linear workflow that is described in the following picture
 
 ![workflow](images/workflow.PNG)
 

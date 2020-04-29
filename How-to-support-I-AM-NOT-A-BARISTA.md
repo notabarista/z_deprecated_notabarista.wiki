@@ -1,7 +1,6 @@
-# Working on a issue
 
 ## Introduction
-Anyone who wants to contribute to _notabarista_ can support our app development.
+Aanyone who wants to notabarista can support our app development
 All issues can be found in the Project [section](https://github.com/IAMNOTABARISTA/notabarista/projects/2)
 
 ## Working with issues

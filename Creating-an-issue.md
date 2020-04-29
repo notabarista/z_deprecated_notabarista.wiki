@@ -34,7 +34,7 @@ To consider that an issue is done, _all_ acceptance criteria requires to be cove
 Bellow we have the acceptance criteria's that can be present in the issue description:
 * All new code modified must be tested before review
 * Code guidelines should be consistent - TBD
-* Unit/Developer test for core functionality
+* Unit/Developer tests for core functionality
 * Static analysis code required
 
 ### Bug

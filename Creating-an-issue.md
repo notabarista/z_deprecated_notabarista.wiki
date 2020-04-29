@@ -1,3 +1,5 @@
+# Creating an issue
+
 ## Introduction
 
 This document contains the general guidelines on how to create an issue.
@@ -6,6 +8,14 @@ Two types of issues are defined:
 * Task
 * Bug.
 
+### Steps to create a new issue
+1. Click on the plus sign in the _Open_ board.
+
+2. Write a title for the note.
+
+3. Click on the three dots of the note and select _Convert to issue_.
+
+4. Add description in the body. 
 
 ### Guidelines for tasks
 

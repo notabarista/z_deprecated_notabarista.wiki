@@ -16,7 +16,7 @@ All issues can be found in the Project [section](https://github.com/IAMNOTABARIS
 ### Issue status
 * Open: newly created issue, must be vetted (if accepted will be moved into Open)
 * To do:  planned issue but not started
-* In progress: actively being worked on (issue assigned to contributor)
+* In progress: actively being worked on (issue assigned to a contributor)
 * Review in progress: implemented issue, review findings can appear
 * Review approved: the issue was successfully verified  and meets the verification criteria
 * Done: Issue is complete , no more work has to be done
@@ -27,3 +27,8 @@ We  have defined a linear workflow that is described in the following picture
 
 ![workflow](images/workflow.PNG)
 
+Steps:
+1. The contributor chooses an issue from the **To do** column and assigns it to himself. 
+2. Before starting working on it moves the issue to ** In Progress**
+3. When the task is finished the ticket is moved to  **Review in progress **,a review is created, and findings solved. After all findings are fixed and the review is approved the ticket will be moved to Review approved.
+4. An administrator will Move the ticket to **Done**

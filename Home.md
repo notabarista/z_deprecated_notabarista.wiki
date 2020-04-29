@@ -1,6 +1,6 @@
 # Welcome
 
-This is  the **I am not a barista**  wiki
+This is  the **I am not a barista**  wiki.
 
 We are glad that you are interested.
 

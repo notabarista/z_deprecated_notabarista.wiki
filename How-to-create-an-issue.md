@@ -4,14 +4,14 @@
 
 This chapter contains the general idea of how a software ticket should be created.
 
-Description:
+# Description:
 
 * Describe briefly the issue as clear as possible
-* Specify the version (especially for the bugs)
+* Specify the version, target and os
 * Attach references so they can be easily accessed
 * Set the priority of the ticket using the labels: minor, major, critical
 
-Acceptance criterias:
+# Acceptance criteria:
 * All new code modified must be tested before review
 * Code guidelines should be consistent - TBD
 * Unit tests required (use the label test)

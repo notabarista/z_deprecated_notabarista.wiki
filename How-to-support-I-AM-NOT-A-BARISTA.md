@@ -1,9 +1,11 @@
 
 ## Introduction
 
-Anyone who wants to contribute to the I AM NOT A BARISTA project can check our Project [section](https://github.com/IAMNOTABARISTA/notabarista/projects/2)
+Anyone who wants to contribute to the **I AM NOT A BARISTA** project can check our Project [section](https://github.com/IAMNOTABARISTA/notabarista/projects/2)
 
-In order to organize our work we use issues. 
+In order to organize our work we use GitHub issues.  A issue usually represents a task that can be done by a single contributor.
+
+In next chapter the  issues and the workflow are described.
 
 ## Working with issues
 

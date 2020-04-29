@@ -11,6 +11,8 @@ Two types of issues are defined:
 ### Steps to create a new issue
 1. Click on the plus sign in the _Open_ board.
 
+![step1](images/create_step1.PNG)
+
 2. Write a title for the note and click _Add_.
 
 3. Click on the three dots of the note and select _Convert to issue_.

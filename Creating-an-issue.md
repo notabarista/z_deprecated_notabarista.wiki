@@ -34,7 +34,7 @@ Description:
 * Attach useful resources(images, links, etc)
 * (OPTIONAL) Set the ticket priority using one of the labels: _minor_, _major_, _critical_
 
-Verification criteria: if needed to add additional information that can help to check the task functionality
+Verification criteria: if needed to add additional information that can help to check the task functionality.
  
 
 #### Definition of Done
@@ -42,10 +42,10 @@ Verification criteria: if needed to add additional information that can help to 
 To consider that an issue is done, _all_ acceptance criteria requires to be covered.
 
 Bellow we have the acceptance criteria's that can be present in the issue description:
-* All new code modified must be tested before review
+* All issues **must** be reviewed
 * Code guidelines should be consistent - TBD
 * Unit/Developer tests for core functionality
-* Static analysis code required
+* (OPTIONAL) Static analysis code required
 
 ### Bug
 

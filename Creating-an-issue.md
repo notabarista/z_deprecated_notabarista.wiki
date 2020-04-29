@@ -50,6 +50,4 @@ Bellow we have the acceptance criteria's that can be present in the issue descri
 * (OPTIONAL) Static analysis code required
 
 ### Bug
-WIP
-
-### Verification criteria
+TBD

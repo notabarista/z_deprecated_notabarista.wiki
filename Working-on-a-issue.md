@@ -20,5 +20,5 @@ All issues can be found in the Project [section](https://github.com/IAMNOTABARIS
 * Review in progress: implemented issue, review findings can appear
 * Review approved: the issue was successfully verified  and meets the verification criteria
 * Done: Issue is complete , no more work has to be done
-
+![workflow](images/workflow.png)
 

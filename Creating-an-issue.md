@@ -22,7 +22,7 @@ Should have the following sections:
 Description:
 * Describe the issue as clear as possible
 * Attach useful resources(images, links, etc)
-*(OPTIONAL) Set the ticket priority using one of the labels: _minor_, _major_, _critical_
+* (OPTIONAL) Set the ticket priority using one of the labels: _minor_, _major_, _critical_
 
 Verification criteria: if needed add additional information that can help to check the task functionality
  

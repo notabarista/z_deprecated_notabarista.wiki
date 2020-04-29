@@ -15,9 +15,15 @@ Two types of issues are defined:
 
 2. Write a title for the note and click _Add_.
 
+![step2](images/create_step2.PNG)
+
 3. Click on the three dots of the note and select _Convert to issue_.
 
+![step3](images/create_step3.PNG)
+
 4. Add description in the body - follow the guide lines.
+
+![step4](images/create_step4.PNG)
 
 5. Check if guidelines are respected.
 

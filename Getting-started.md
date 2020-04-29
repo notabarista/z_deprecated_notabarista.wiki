@@ -1,8 +1,8 @@
 # Getting started
 
 Useful links:
-* Building environment
+
+* Reporting a bug
 * [How to contribute ](hhttps://github.com/IAMNOTABARISTA/notabarista/wiki/How-to-contribute)
-* Reporting a bug 
+* Building environment
 * Creating an issue
-* Documentation

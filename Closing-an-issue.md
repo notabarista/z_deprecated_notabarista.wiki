@@ -4,8 +4,9 @@
 
 To consider that an issue is done, **all** acceptance criteria requires to be covered.
 
-Bellow we have the acceptance criteria's that can be present in the issue description:
+For closing an issue will cover the following acceptance criteria's:
 * All issues **must** be reviewed
 * Code guidelines should be consistent - TBD
 * Unit/Developer tests for core functionality
 * (OPTIONAL) Static analysis code required
+* (OPTIONAL) Other criteria's required  by the issue (e.g. documentation task, system testing, etc.)

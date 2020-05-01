@@ -72,7 +72,7 @@ Verification criteria: use the label _bug_ to consider is bug issue.
 
 ### Definition of Done
 
-To consider that an issue is done, _all_ acceptance criteria requires to be covered.
+To consider that an issue is done, **all** acceptance criteria requires to be covered.
 
 Bellow we have the acceptance criteria's that can be present in the issue description:
 * All issues **must** be reviewed

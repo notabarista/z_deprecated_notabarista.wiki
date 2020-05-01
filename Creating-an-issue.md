@@ -46,8 +46,31 @@ Description:
 
 Verification criteria: if needed to add additional information that can help to check the task functionality.
  
+### Guidelines for bugs
 
-#### Definition of Done
+#### Title
+
+A short description of the task.
+
+#### Body
+
+Should have the following sections:
+* Description
+* (OPTIONAL) Verification criteria 
+
+Description:
+* Describe the steps to reproduce the issue
+* Version of the app
+* Additional details such as error/warning messages
+* Attach useful resources(images, links, etc)
+* Frequency 
+* (OPTIONAL) Set the ticket priority using one of the labels: _minor_, _major_, _critical_ 
+
+Verification criteria: use the label _bug_ to consider is bug issue.
+
+**Note: Before working on a bug issue, it requires to set a verification label: _not reproducible_, _inconsistent_, _reproducible_**
+
+### Definition of Done
 
 To consider that an issue is done, _all_ acceptance criteria requires to be covered.
 
@@ -56,6 +79,3 @@ Bellow we have the acceptance criteria's that can be present in the issue descri
 * Code guidelines should be consistent - TBD
 * Unit/Developer tests for core functionality
 * (OPTIONAL) Static analysis code required
-
-### Bug
-TBD

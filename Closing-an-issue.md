@@ -9,4 +9,4 @@ For closing an issue will cover the following acceptance criteria's:
 * Code guidelines should be consistent - TBD
 * Unit/Developer tests for core functionality
 * (OPTIONAL) Static analysis code required
-* (OPTIONAL) Other criteria's required  by the issue (e.g. documentation task, system testing, etc.)
+* (OPTIONAL) Other criteria's required  by the issue (e.g. documentation , system testing, etc.)

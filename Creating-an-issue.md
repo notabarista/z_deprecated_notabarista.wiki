@@ -69,13 +69,3 @@ Description:
 Verification criteria: use the label _bug_ to consider is bug issue.
 
 **:warning: Before working on a bug issue, it requires to set a verification label: _not reproducible_, _inconsistent_, _reproducible_**
-
-### Definition of Done
-
-To consider that an issue is done, **all** acceptance criteria requires to be covered.
-
-Bellow we have the acceptance criteria's that can be present in the issue description:
-* All issues **must** be reviewed
-* Code guidelines should be consistent - TBD
-* Unit/Developer tests for core functionality
-* (OPTIONAL) Static analysis code required

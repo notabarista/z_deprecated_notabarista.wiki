@@ -8,5 +8,5 @@ For closing an issue will cover the following acceptance criteria's:
 * All issues **must** be reviewed
 * Code guidelines should be consistent - TBD
 * Unit/Developer tests for core functionality
-* (OPTIONAL) Static analysis code required
-* (OPTIONAL) Other criteria's required  by the issue (e.g. documentation , system testing, etc.)
+* (OPTIONAL)  Static code analysis passed
+* (OPTIONAL) Other specific criteria to an issue (e.g. documentation , system testing, etc.)

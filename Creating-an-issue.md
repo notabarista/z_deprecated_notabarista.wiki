@@ -68,7 +68,7 @@ Description:
 
 Verification criteria: use the label _bug_ to consider is bug issue.
 
-**Note: Before working on a bug issue, it requires to set a verification label: _not reproducible_, _inconsistent_, _reproducible_**
+**:warning: Before working on a bug issue, it requires to set a verification label: _not reproducible_, _inconsistent_, _reproducible_**
 
 ### Definition of Done
 

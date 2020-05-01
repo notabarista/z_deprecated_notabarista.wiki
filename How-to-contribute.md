@@ -34,6 +34,7 @@ We  have defined a linear workflow that is described in the following picture
  4. After all findings are fixed and the review is approved the ticket will be moved to **Review approved** column.
 5. An administrator will Move the ticket to **Done**.
 
+Note: The verification criteria can be found in the [close an issue section](https://github.com/IAMNOTABARISTA/notabarista/wiki/Closing-an-issue)
 ### Creating a new issue:
 How to create a new issue is presented [here](https://github.com/IAMNOTABARISTA/notabarista/wiki/Creating-an-issue).
 

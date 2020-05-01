@@ -35,7 +35,7 @@ We  have defined a linear workflow that is described in the following picture
 5. An administrator will Move the ticket to **Done**.
 
 ### Creating a new issue:
-How to create a new issue is presented here.
+How to create a new issue is presented [here](https://github.com/IAMNOTABARISTA/notabarista/wiki/Creating-an-issue).
 
 
 

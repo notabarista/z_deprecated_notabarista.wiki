@@ -8,11 +8,11 @@ Anyone who wants to contribute to the **I AM NOT A BARISTA** project can check t
 
 3. Set up the  [environmet](https://github.com/IAMNOTABARISTA/notabarista/wiki/Enviroment-Setup)(only for development issues).
 
-4. Clone our repository and create your branch ([help](https://github.com/IAMNOTABARISTA/notabarista/wiki/Using-version--control)).
+4. Clone our repository and create your branch ([steps](https://github.com/IAMNOTABARISTA/notabarista/wiki/Using-version--control)).
 
 5. Implement the issue.
 
-6. Create a pull request([an learning resource](https://www.wikihow.com/Create-a-Pull-Request-on-Github)).
+6. Create a pull request([wikihow learning resource](https://www.wikihow.com/Create-a-Pull-Request-on-Github)).
 
 ## Additional information 
 

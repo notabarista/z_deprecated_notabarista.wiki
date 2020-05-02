@@ -1,6 +1,6 @@
 ## Quick start:
-1. Check our project [board](https://github.com/IAMNOTABARISTA/notabarista/projects/2) and select an issue from **To do** column
-2. Check our issue  workflow page
+1. Check our project [board](https://github.com/IAMNOTABARISTA/notabarista/projects/2) and select an issue from **To do** column.
+2. Check our issue  workflow [page](https://github.com/IAMNOTABARISTA/notabarista/wiki/Working-with-issues).
 3. Set up the  environment (only for development issues)
 4. Clone our repository and create your branch
 5. Implement the issue

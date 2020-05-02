@@ -50,4 +50,4 @@ git push --set-upstream origin <branch_name>
 4. git add Readme.md
 
 5. git commit -m "t_11: update Readme file"
-6 .git push --set-upstream origin task_create_readme
+6. git push --set-upstream origin task_create_readme

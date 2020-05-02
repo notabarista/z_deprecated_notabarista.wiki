@@ -1,7 +1,7 @@
 # Getting started
 
 ## Quick start:
-1. Check our project board and select an issue from ***To do** column/
+1. Check our project board and select an issue from **To do** column
 2. Check our issue  workflow page
 3. Set up the  environment (only for development issues)
 4. Clone our repository and create your branch

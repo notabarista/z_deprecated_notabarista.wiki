@@ -4,7 +4,7 @@
 3. Set up the  environment (only for development issues)
 4. Clone our repository and create your branch ([help](https://github.com/IAMNOTABARISTA/notabarista/wiki/Using-version--control))
 5. Implement the issue
-6. Create a pull request.
+6. Create a [pull request](https://www.wikihow.com/Create-a-Pull-Request-on-Github).
 
 
 In order to organize our work we use GitHub issues.  A issue usually represents a task that can be done by a single contributor.

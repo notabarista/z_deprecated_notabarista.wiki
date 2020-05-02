@@ -32,7 +32,7 @@ git add <file1Name> <file2Name> ...
 
 5.Commit  changes
 git -commit -m"t_<ticket_number>: short description of the message message"
-
+![where to find the ticket number](images/ticket_number.PNG)
 Each commit message must start with "t_<ticket_number>:"
 
 

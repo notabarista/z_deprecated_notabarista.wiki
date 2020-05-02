@@ -31,10 +31,11 @@ Ex Bad:
 git add <file1Name> <file2Name> ...
 
 5.Commit  changes
-git -commit -m"t_<ticket_number>: short description of the message message"
-![where to find the ticket number](images/ticket_number.PNG)
-Each commit message must start with "t_<ticket_number>:"
+git -commit -m"t_<issue_number>: short description of the message"
 
+Each commit message must start with "t_<issue_number>:"
+The issue number can be found in the bottom left of a ticket.
+![where to find the ticket number](images/ticket_number.PNG)
 
 6. Send changes to server
 git push --set-upstream origin <branch_name>

@@ -6,7 +6,7 @@ Anyone who wants to contribute to the **I AM NOT A BARISTA** project can check t
 
 2. Check our issue  workflow [page](https://github.com/IAMNOTABARISTA/notabarista/wiki/Working-with-issues) to find more about how the issue board is organized  and  the life cycle of an issue.
 
-3. Set up the  environment (only for development issues).
+3. Set up the  [environmet](https://github.com/IAMNOTABARISTA/notabarista/wiki/Enviroment-Setup)(only for development issues).
 
 4. Clone our repository and create your branch ([help](https://github.com/IAMNOTABARISTA/notabarista/wiki/Using-version--control)).
 

@@ -13,11 +13,11 @@ git clone master
 git checkout -b <branch_name>
 
 Branch naming convention:
-The branch name will always start with one of the following keywords: task, branch and a short description of the issue, each word separated by an underscore "_".
+The branch name will always start with one of the following keywords: issue,bug, branch and a short description of the issue, each word separated by an underscore "_".
 
 Ex Good:
-* task_created_using_version_control_page
-* task_user_login_web_page
+* issue_created_using_version_control_page
+* issue_user_login_web_page
 * bug_cannot_login_on_android_phones
 
 Ex Bad:

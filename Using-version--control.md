@@ -35,6 +35,7 @@ git -commit -m"t_<issue_number>: short description of the message"
 
 Each commit message must start with "t_<issue_number>:"
 The issue number can be found in the bottom left of a ticket.
+
 ![where to find the ticket number](images/ticket_number.PNG)
 
 6. Send changes to server
@@ -50,5 +51,5 @@ git push --set-upstream origin <branch_name>
 
 4. git add Readme.md
 
-5. git commit -m "t_11: update Readme file"
+5. git commit -m "i_11: update Readme file"
 6. git push --set-upstream origin task_create_readme

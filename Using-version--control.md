@@ -1,6 +1,53 @@
-## Introduction 
+## Prerequisites
 
-First you have to select an issue. To help you can use the [How to contribute](https://github.com/IAMNOTABARISTA/notabarista/wiki/How-to-contribute)
+We are using git for version control you can download it for free [here](https://git-scm.com/downloads).
 
-We are using git for version control you can download it [here](https://git-scm.com/downloads).
+A git tutorial can be found [here](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners).
 
+## Steps
+
+1. Clone our repository
+git clone master
+
+2. Create a new branch
+git checkout -b <branch_name>
+
+Branch naming convention:
+The branch name will always start with one of the following keywords: task, branch and a short description of the issue, each word separated by an underscore "_".
+
+Ex Good:
+* task_created_using_version_control_page
+* task_user_login_web_page
+* bug_cannot_login_on_android_phones
+
+Ex Bad:
+* mybranch123
+* task_issue
+* this_is_a_branch
+
+3. Solve issue
+
+4. Add changes to local repository
+git add <file1Name> <file2Name> ...
+
+5.Commit  changes
+git -commit -m"t_<ticket_number>: short description of the message message"
+
+Each commit message must start with "t_<ticket_number>:"
+
+
+6. Send changes to server
+git push --set-upstream origin <branch_name>
+
+## Example:
+
+1. git clone https://github.com/IAMNOTABARISTA/notabarista.git
+
+2. git checkout -b task_update_readme
+
+3. Implement ticket ...
+
+4. git add Readme.md
+
+5. git commit -m "t_11: update Readme file"
+6 .git push --set-upstream origin task_create_readme

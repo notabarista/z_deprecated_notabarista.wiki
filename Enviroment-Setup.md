@@ -16,4 +16,9 @@
 
 **IDE**: Visual studio code 
 
-**Framework**: Angular 9.1.4
+**Framework**: Angular 9.1.4 (with node.js)
+
+##  Setup:
+1. Use Intelij to import the maven project
+2. Start the angular application with ng serve
+

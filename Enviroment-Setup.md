@@ -10,7 +10,8 @@
 * Package: Jar 
 * Language: Kotlin 
 * JDK: Java 14 
-* Package:  Jar 
+* Package:  Jar
+* SpringBoot: 2.3.0 
 
 ### Frontend
 

@@ -12,6 +12,7 @@
 * JDK: Java 14 
 * Package:  Jar
 * SpringBoot: 2.3.0 
+* MySQL 8.0.20
 
 ### Frontend
 

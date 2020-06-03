@@ -1,1 +1,1 @@
-Data base  configuration
+Data base configuration instructions can be found [here](https://github.com/notabarista/notabarista/wiki/Configuring-DB)

@@ -8,3 +8,6 @@ If you want to support our app development you can start [here.](https://github.
 
 If you want to sing up as a volunteer for the I am not a barista cause please visit [our page](https://notabarista.org/volunteer/)
 
+# Developer Information 
+
+All links that explain how to use the app can be found here

@@ -10,4 +10,4 @@ If you want to sing up as a volunteer for the I am not a barista cause please vi
 
 # Developer Information 
 
-All links that explain how to use the app can be found here
+All links that explain how to use the app can be found [here](https://github.com/notabarista/notabarista/wiki/Development)

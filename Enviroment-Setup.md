@@ -8,7 +8,7 @@
 
 * Type: Maven 
 * Package: Jar 
-* Language: Kotlin 
+* Language: Java
 * JDK: Java 14 
 * Package:  Jar
 * SpringBoot: 2.3.0 
